@@ -1,0 +1,1 @@
+Bu uygulamada Timer0 modülü kesme (interrupt) modunda kullanılmıştır. SysCtlClockGet() ile sistem frekansı referans alınarak 1 saniyelik periyotlar donanım tabanlı sayıldığı için, yazılımsal gecikmelere (delay) göre çok daha yüksek doğruluk (accuracy) sağlanmıştır ve ekran yenileme hızı işlemciyi yormadan gerçekleştirilmiştir.
